@@ -36,7 +36,7 @@
       '';
     };
     imageSize = lib.mkOption {
-      type = lib.types.strMatching "[0-9]+[KMGTP]?";
+      type = lib.types.strMatching "-?[0-9]+[KMGTP]?";
       description = ''
         size of the image when disko images are created
         is used as an argument to "qemu-img create ..."
